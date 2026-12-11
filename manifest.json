@@ -1,0 +1,87 @@
+[
+  {
+    "path": "docs/01-tricerat-reverse-engineering/01-windows-reverse-engineering.md",
+    "category": "Tricerat Reverse Engineering",
+    "title": "Part I \u2014 Windows Reverse Engineering"
+  },
+  {
+    "path": "docs/01-tricerat-reverse-engineering/02-linux-reverse-engineering.md",
+    "category": "Tricerat Reverse Engineering",
+    "title": "Part II \u2014 Linux Reverse Engineering"
+  },
+  {
+    "path": "docs/01-tricerat-reverse-engineering/03-enhanced-nextgen-architecture.md",
+    "category": "Tricerat Reverse Engineering",
+    "title": "Part III \u2014 Next-Gen Architecture"
+  },
+  {
+    "path": "docs/01-tricerat-reverse-engineering/04-verification-and-lab-matrix.md",
+    "category": "Tricerat Reverse Engineering",
+    "title": "Part IV \u2014 Verification & Lab Matrix"
+  },
+  {
+    "path": "docs/01-tricerat-reverse-engineering/05-tricerat-linux-binary-re-and-beneficial-guide.md",
+    "category": "Tricerat Reverse Engineering",
+    "title": "Part V \u2014 Linux Binary RE & Beneficial Guide"
+  },
+  {
+    "path": "docs/01-tricerat-reverse-engineering/06-tricerat-complete-reverse-engineering-report.md",
+    "category": "Tricerat Reverse Engineering",
+    "title": "Tricerat Complete RE Report"
+  },
+  {
+    "path": "docs/02-universal-and-windows-architecture/01-universal-scanner-redirection-master-research.md",
+    "category": "Universal & Windows VDI",
+    "title": "Universal Scanner Redirection Master Research"
+  },
+  {
+    "path": "docs/02-universal-and-windows-architecture/02-windows-to-windows-vdi-master-research.md",
+    "category": "Universal & Windows VDI",
+    "title": "Windows-to-Windows VDI Master Research"
+  },
+  {
+    "path": "docs/02-universal-and-windows-architecture/03-windows-vdi-competitor-research.md",
+    "category": "Universal & Windows VDI",
+    "title": "Windows VDI Competitor Research"
+  },
+  {
+    "path": "docs/03-linux-vdi-and-scanpulse/01-linux-vdi-overview.md",
+    "category": "Linux VDI & ScanPulse",
+    "title": "Linux Host to Linux VDI Overview"
+  },
+  {
+    "path": "docs/03-linux-vdi-and-scanpulse/02-linux-vdi-scanner-redirection-architecture.md",
+    "category": "Linux VDI & ScanPulse",
+    "title": "Linux VDI Scanner Redirection Architecture"
+  },
+  {
+    "path": "docs/03-linux-vdi-and-scanpulse/03-linux-vdi-products-comparison.md",
+    "category": "Linux VDI & ScanPulse",
+    "title": "Linux VDI Products & Tech Comparison"
+  },
+  {
+    "path": "docs/03-linux-vdi-and-scanpulse/04-direct-tcp-approach.md",
+    "category": "Linux VDI & ScanPulse",
+    "title": "Direct TCP Approach"
+  },
+  {
+    "path": "docs/03-linux-vdi-and-scanpulse/05-grpc-approach.md",
+    "category": "Linux VDI & ScanPulse",
+    "title": "gRPC Scanner Redirection Approach"
+  },
+  {
+    "path": "docs/03-linux-vdi-and-scanpulse/06-scanpulse-architecture.md",
+    "category": "Linux VDI & ScanPulse",
+    "title": "ScanPulse Architecture"
+  },
+  {
+    "path": "docs/03-linux-vdi-and-scanpulse/07-scanpulse-complete-implementation-plan.md",
+    "category": "Linux VDI & ScanPulse",
+    "title": "ScanPulse Complete Implementation Plan"
+  },
+  {
+    "path": "docs/03-linux-vdi-and-scanpulse/08-scanpulse-test-plan.md",
+    "category": "Linux VDI & ScanPulse",
+    "title": "ScanPulse Test Plan"
+  }
+]
